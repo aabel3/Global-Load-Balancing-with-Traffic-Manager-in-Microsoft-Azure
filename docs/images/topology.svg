@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b1f24"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+  <rect width="900" height="640" fill="#ffffff"/>
+<rect x="300" y="30" width="300" height="96" rx="12" fill="#ede7f6" stroke="#5e35b1" stroke-width="2"/>
+<circle cx="345" cy="78" r="22" fill="#5e35b1"/><path d="M335 78 h20 M350 70 l8 8 l-8 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="465" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="#1b1f24">Azure Traffic Manager</text>
+<text x="465" y="84" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">Performance routing (DNS)</text>
+<text x="465" y="104" text-anchor="middle" font-size="12" font-weight="600" fill="#5e35b1">&lt;prefix&gt;-TM.trafficmanager.net</text>
+<rect x="30" y="190" width="390" height="270" rx="22" fill="#ffffff" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="50" y="216" text-anchor="start" font-size="14" font-weight="700" fill="#1b1f24">Region 1 · Canada Central</text>
+<rect x="48" y="228" width="354" height="214" rx="12" fill="#f0f7ff" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="60" y="248" text-anchor="start" font-size="12" font-weight="600" fill="#1565c0">&lt;prefix&gt;-VNet-R1 · 10.30.1.0/26</text>
+<polygon points="110,291 144,321 110,351 76,321" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<path d="M96 321 h28 M116 313 l8 8 l-8 8 M104 313 l-8 8 l8 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">&lt;prefix&gt;-LB-R1</text>
+<text x="110" y="283" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">Standard · round robin</text>
+<rect x="250" y="250" width="80" height="46" rx="5" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<polygon points="290,258 304,266 304,282 290,290 276,282 276,266" fill="none" stroke="#fff" stroke-width="2.2"/>
+<rect x="282" y="296" width="16" height="7" fill="#1e88e5"/><rect x="272" y="303" width="36" height="5" rx="2" fill="#1e88e5"/>
+<text x="290" y="326" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">Canada-webServer1</text>
+<text x="290" y="340" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">zone 1</text>
+<rect x="250" y="346" width="80" height="46" rx="5" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<polygon points="290,354 304,362 304,378 290,386 276,378 276,362" fill="none" stroke="#fff" stroke-width="2.2"/>
+<rect x="282" y="392" width="16" height="7" fill="#1e88e5"/><rect x="272" y="399" width="36" height="5" rx="2" fill="#1e88e5"/>
+<text x="290" y="422" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">Canada-webServer2</text>
+<text x="290" y="436" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">zone 2</text>
+<polyline points="144,321 200,321 200,273 250,273" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="200,321 200,369 250,369" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="190" width="390" height="270" rx="22" fill="#ffffff" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="500" y="216" text-anchor="start" font-size="14" font-weight="700" fill="#1b1f24">Region 2 · Spain Central</text>
+<rect x="498" y="228" width="354" height="214" rx="12" fill="#f0f7ff" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="510" y="248" text-anchor="start" font-size="12" font-weight="600" fill="#1565c0">&lt;prefix&gt;-VNet-R2 · 10.30.1.64/26</text>
+<polygon points="790,291 824,321 790,351 756,321" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<path d="M776 321 h28 M796 313 l8 8 l-8 8 M784 313 l-8 8 l8 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">&lt;prefix&gt;-LB-R2</text>
+<text x="790" y="283" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">Standard · round robin</text>
+<rect x="540" y="250" width="80" height="46" rx="5" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<polygon points="580,258 594,266 594,282 580,290 566,282 566,266" fill="none" stroke="#fff" stroke-width="2.2"/>
+<rect x="572" y="296" width="16" height="7" fill="#1e88e5"/><rect x="562" y="303" width="36" height="5" rx="2" fill="#1e88e5"/>
+<text x="580" y="326" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">Spain-webServer1</text>
+<text x="580" y="340" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">zone 1</text>
+<rect x="540" y="346" width="80" height="46" rx="5" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/>
+<polygon points="580,354 594,362 594,378 580,386 566,378 566,362" fill="none" stroke="#fff" stroke-width="2.2"/>
+<rect x="572" y="392" width="16" height="7" fill="#1e88e5"/><rect x="562" y="399" width="36" height="5" rx="2" fill="#1e88e5"/>
+<text x="580" y="422" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">Spain-webServer2</text>
+<text x="580" y="436" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">zone 2</text>
+<polyline points="756,321 700,321 700,273 620,273" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="700,321 700,369 620,369" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<line x1="340" y1="126" x2="270" y2="190" stroke="#5e35b1" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="560" y1="126" x2="630" y2="190" stroke="#5e35b1" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="268" y="160" text-anchor="end" font-size="11" font-weight="400" fill="#5e35b1">endpoint</text>
+<text x="632" y="160" text-anchor="start" font-size="11" font-weight="400" fill="#5e35b1">endpoint</text>
+<circle cx="110" cy="523" r="14" fill="#26a69a"/><path d="M84 563 a26 26 0 0 1 52 0 z" fill="#26a69a"/>
+<text x="110" y="590" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">Your local computer</text>
+<text x="110" y="606" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">(lands on Canada)</text>
+<rect x="640" y="500" width="236" height="124" rx="16" fill="#ffffff" stroke="#1b1f24" stroke-width="2"/>
+<text x="660" y="522" text-anchor="start" font-size="13" font-weight="700" fill="#1b1f24">Region 3 · South Africa North</text>
+<circle cx="700" cy="556" r="14" fill="#1e6fb8"/><path d="M674 596 a26 26 0 0 1 52 0 z" fill="#1e6fb8"/>
+<text x="790" y="562" text-anchor="middle" font-size="12" font-weight="700" fill="#1b1f24">South-Africa</text>
+<text x="790" y="579" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">Windows 10 client</text>
+<text x="790" y="596" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">&lt;prefix&gt;-VNet-R3</text>
+<text x="790" y="612" text-anchor="middle" font-size="11" font-weight="400" fill="#4b5563">(lands on Spain)</text>
+<line x1="110" y1="500" x2="110" y2="351" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<line x1="790" y1="500" x2="790" y2="351" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="82,548 14,548 14,78 300,78" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#b)"/>
+<polyline points="876,548 886,548 886,78 600,78" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#b)"/>
+<text x="24" y="170" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">DNS lookup</text>
+<text x="876" y="170" text-anchor="end" font-size="11" font-weight="400" fill="#6b7280">DNS lookup</text>
+<text x="170" y="480" text-anchor="start" font-size="11" font-weight="400" fill="#374151">HTTP to the closest region</text>
+</svg>
