@@ -41,7 +41,7 @@ Global-Load-Balancing-with-Traffic-Manager-in-Microsoft-Azure/
 │       ├── spain-webserver1-iisstart.htm    # light blue page
 │       └── spain-webserver2-iisstart.htm    # orange page
 ├── demo/
-│   └── README.md                            # demo script; place the recording here
+│   └── global-load-balancing-demo.mp4      # demo script; place the recording here
 ├── docs/
 │   ├── images/topology.svg
 │   ├── topology.md                          # resources, addressing, load balancers, Traffic Manager
@@ -138,7 +138,8 @@ The DNS answer points at the Canada load balancer from your computer and at the 
 
 ## 🎬 Demo
 
-A walkthrough of the finished environment is recorded from the script in [demo/README.md](demo/README.md). Add the recording to that folder (for example `demo/global-load-balancing-demo.mp4`) and link it here.
+A recorded walkthrough of the finished environment is in [demo/global-load-balancing.mp4](demo/global-load-balancing-demo.mp4).
+
 
 ---
 
